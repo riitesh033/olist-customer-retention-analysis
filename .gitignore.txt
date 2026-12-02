@@ -1,0 +1,21 @@
+# Power BI temporary files
+*.tmp
+*.bak
+~$*
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# PostgreSQL backups
+*.dump
+*.backup
